@@ -15,7 +15,14 @@ body {
   align-items: center;
   font-family: Arial, sans-serif;
 }
+.stars {
+    display: flex;
+  justify-content: end;
+  color: #f9c806;
+  font-size: 1.2rem;
+  align-items: center;
 
+}
 
 .reviews-section {
   display: flex;
@@ -66,7 +73,7 @@ body {
   border-radius: 10px;
   display: flex;
   align-items: center;
-  justify-content: flex-start;
+
   padding: 10px;
   width: 620px;
   gap: 10px;
